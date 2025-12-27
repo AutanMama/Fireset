@@ -8,9 +8,10 @@
 
 ---
 
-**Fireset** is a game engine written in C, its main goal is to both give that good retro feel and make gamedev easy for everyone.
-feel free to use it to develop your game or to modify it, also, if you want to contribute, just fork it and create a pull request!
-if you find any issue or have a cool idea/suggestion, share it on github issues or send me an e-mail!
+Fireset is a game engine written in C. Its main goal is to provide a good retro feel while making game development easy for everyone.
+
+You are free to use it to develop your own games or modify it. If you want to contribute, simply fork the repository and create a pull request.  
+If you find any issues or have ideas or suggestions, please share them on GitHub Issues or contact me by email.
 
 ---
 
